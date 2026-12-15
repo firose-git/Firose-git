@@ -1,10 +1,23 @@
-#💫 About Me
+## 💫 About Me
 
-MCA graduate from AIMS Institutes, Peenya, Bengaluru, with a strong passion for building innovative digital solutions using Python, AI/ML, and modern web technologies.
+🚀 **Python Full Stack Developer | Aspiring AI Engineer**
 
-As a Python Full-Stack and AI/ML Developer, I have gained hands-on experience through internships and real-world projects, creating scalable, intelligent, and user-centric applications. I enjoy transforming ideas into impactful products by combining clean code, creative problem-solving, and emerging technologies.
+MCA graduate passionate about engineering intelligent applications and building impactful digital experiences through Python, Artificial Intelligence, Machine Learning, and modern web technologies.
 
-A fast learner, innovation-driven developer, and collaborative team player who embraces new challenges and continuously explores modern tools, automation, and AI-powered solutions. Actively seeking opportunities to contribute, grow, and create meaningful technology in Python Development, Artificial Intelligence, and Full-Stack Engineering.
+I specialize in Python-based development, with hands-on experience in Django, REST APIs, MongoDB, SQL, and frontend technologies. Through internships, freelance engagements, client-based assignments, and independent projects, I have explored the complete development journey — from transforming ideas into functional applications to building scalable and user-focused solutions.
+
+💡 **What Drives Me**
+- 🤖 Exploring AI/ML and developing intelligent, data-driven solutions.
+- 💻 Building dynamic, responsive, and scalable full-stack applications.
+- ⚙️ Developing backend systems, REST APIs, and database-driven applications.
+- 🔍 Solving real-world problems through clean code and creative thinking.
+- 🌱 Continuously learning emerging technologies and modern development practices.
+
+🎯 **My Vision**
+
+To grow as an AI Engineer and Python Full Stack Developer, combining intelligent technologies with practical software engineering to create meaningful solutions that make a difference.
+
+**Always Building | Always Learning | Always Innovating**
 
 
 
