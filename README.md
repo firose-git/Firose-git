@@ -1,175 +1,211 @@
 # 👋 Hi, I'm Mohamed Firose
 
-### 🚀 Python Full Stack Developer | AI Engineer in Progress | Building Intelligent Applications
+<h3 align="center">🚀 Python Full Stack Developer | AI Engineer | Technology Enthusiast</h3>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:312E81,100:06B6D4&text=Mohamed%20Firose&fontColor=ffffff&fontSize=48&fontAlignY=45&desc=Code%20%7C%20AI%20%7C%20Innovation&descAlignY=65&descSize=18](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:0F172A,50:312E81,100:06B6D4\&text=Mohamed%20Firose\&fontColor=ffffff\&fontSize=48\&fontAlignY=45\&desc=Code%20%7C%20AI%20%7C%20Innovation\&descAlignY=65\&descSize=18)" width="100%" /> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=200&section=header&text=Mohamed%20Firose&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20Digital%20Solutions&descAlignY=58&descSize=16" width="100%" />
+</p>
 
-\<p align="center">   \<a href="[https://github.com/firose-git](https://github.com/firose-git)">     \<img src="[https://img.shields.io/badge/GitHub-firose--git-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-firose--git-181717?style=for-the-badge\&logo=github)" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-AI%20Engineering-6366F1?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20Engineering-6366F1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Approach-Build%20%26%20Innovate-06B6D4?style=for-the-badge](https://img.shields.io/badge/Approach-Build%20%26%20Innovate-06B6D4?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Exploring+Agentic+AI+%26+LLMs;Building+Intelligent+Applications;Passionate+About+Innovation+%26+Technology" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-Engineering-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Full--Stack-Development-06B6D4?style=for-the-badge&logo=codeigniter&logoColor=white" />
+</p>
 
 ---
 
 ## 💫 About Me
 
-I'm an **MCA graduate, Python Full Stack Developer, and aspiring AI Engineer** passionate about building intelligent applications, solving real-world problems, and exploring the future of Artificial Intelligence.
+I'm an **MCA graduate, Python Full Stack Developer, and aspiring AI Engineer** passionate about building intelligent applications and innovative digital solutions.
 
-My interests span across **Python development, AI/ML, Agentic AI, backend engineering, API development, database systems, and modern web technologies.**
+I enjoy working across the software development lifecycle, from understanding real-world problems and designing application architecture to developing backend systems, APIs, databases and user-friendly interfaces.
 
-I enjoy transforming ideas into practical software solutions — from understanding a problem and designing its architecture to developing applications and exploring intelligent automation.
+My technical interests include **Python, Agentic AI, Artificial Intelligence, Machine Learning, LLMs, RAG, FastAPI, Django and modern full-stack development.**
 
-### 🧠 What I'm Passionate About
+### 🧠 What I Do
 
-- 🤖 **Artificial Intelligence:** Exploring LLMs, Agentic AI, RAG and intelligent applications.
-- 🐍 **Python Engineering:** Building backend systems, APIs and automation solutions.
-- ⚡ **Backend Development:** Working with FastAPI, Django and REST APIs.
-- 🌐 **Full Stack Development:** Creating modern and responsive web applications.
-- 🗄️ **Database Engineering:** Working with SQL and NoSQL databases.
-- 🔐 **AI & Cybersecurity:** Exploring AI security, application security and responsible AI.
-- 🚀 **Product Development:** Building innovative projects that solve practical problems.
+- 🤖 Exploring Agentic AI, AI Agents, LLMs and intelligent automation.
+- 🐍 Developing backend applications using Python, Django and FastAPI.
+- 🌐 Building responsive and dynamic web applications.
+- ⚡ Designing REST APIs and backend services.
+- 🗄️ Working with relational and NoSQL databases.
+- 🔐 Exploring cybersecurity and AI application security.
+- 🚀 Developing practical software products that solve real-world problems.
 
-### 🎯 My Engineering Philosophy
+### 🎯 My Goal
 
-> Don't just write code. Understand the problem, design the solution, build it properly, and make it useful.
+To become a skilled AI Engineer and Full Stack Developer by combining intelligent technologies, secure software engineering and creative problem-solving.
+
+> Build with purpose. Engineer with passion. Innovate without limits.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. THEERVU – Multilingual Problem-to-Resolution Platform
+### 🟣 01. THEERVU – Multilingual Problem Resolution Platform
 
-Building a platform that helps ordinary people understand their problems, identify resolution processes, organise supporting evidence and prepare complaints or requests.
+<img src="https://img.shields.io/badge/Project-AI%20Powered-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Problem%20Resolution-06B6D4?style=flat-square" />
 
-**Highlights:**
+A multilingual platform designed to help ordinary people understand their problems, identify resolution processes, organise supporting evidence and prepare complaints or requests.
 
-- Multilingual experience with Tamil and English.
+**Key Highlights**
+- Tamil and English language support.
 - AI-assisted problem understanding.
 - Evidence and document organisation.
 - Structured problem-resolution workflows.
-- Focus on accessibility and practical problem-solving.
+- Accessible experience for non-technical users.
 
-**Tech:** Python | FastAPI | Next.js | PostgreSQL | AI
+**Technology:** Python | FastAPI | Next.js | PostgreSQL | AI
 
-### 02. FixGraph AI – Intelligent Equipment Maintenance Platform
+### 🔵 02. FixGraph AI – Intelligent Equipment Maintenance
 
-An AI-powered maintenance assistant designed to help technicians troubleshoot HVAC and equipment problems using technical manuals, repair information and intelligent search.
+<img src="https://img.shields.io/badge/Project-AI%20Maintenance-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-RAG%20%26%20AI-0891B2?style=flat-square" />
 
-**Highlights:**
+An intelligent maintenance assistant designed to help technicians troubleshoot equipment problems using technical manuals and AI-assisted information retrieval.
 
-- AI-assisted troubleshooting.
-- Technical manual intelligence using RAG.
-- Text, voice and image-based problem reporting.
-- Repair history and service reporting.
+**Key Highlights**
+- Intelligent troubleshooting.
+- Technical manual search using RAG.
+- Text, voice and image-based reporting.
+- Maintenance history and service reporting.
 
-**Tech:** Python | FastAPI | Flutter | Next.js | PostgreSQL | AI
+**Technology:** Python | FastAPI | Flutter | Next.js | PostgreSQL | AI
 
-### 03. RevenueGuard – Intelligent Revenue Leakage Detection
+### 🟢 03. RevenueGuard – Revenue Leakage Detection
 
-A finance-focused application concept designed to identify billing discrepancies by comparing invoice data against contract documents.
+<img src="https://img.shields.io/badge/Project-FinTech-16A34A?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Financial%20Validation-059669?style=flat-square" />
 
-**Highlights:**
+A finance-focused application designed to identify billing discrepancies by comparing invoice data against contract documents.
 
+**Key Highlights**
 - Invoice and contract comparison.
 - Rule-based discrepancy detection.
-- Structured financial data validation.
+- Financial data validation.
 - Revenue leakage identification.
 
-**Tech:** Python | FastAPI | SQL | Data Processing
+**Technology:** Python | FastAPI | SQL | Data Processing
 
-### 04. ShiftPilot AI – Intelligent Employee Handover
+### 🟠 04. ShiftPilot AI – Intelligent Employee Handover
 
-An intelligent employee handover concept designed to improve shift communication and operational continuity across restaurants, retail and hospitality businesses.
+<img src="https://img.shields.io/badge/Project-Workplace%20AI-F97316?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Voice%20Automation-EA580C?style=flat-square" />
 
-**Highlights:**
+An intelligent employee handover concept designed to improve shift communication and operational continuity.
 
-- Voice-based handovers.
+**Key Highlights**
+- Voice-based employee handovers.
 - Structured shift information.
-- Improved operational communication.
+- Operational communication.
+- Designed for hospitality, retail and restaurant operations.
 
-**Tech:** AI | Python | Web Technologies
+**Technology:** AI | Python | Web Technologies
 
 ---
 
-## 💻 Technology Stack
+## 💻 Tech Stack & Technologies
 
 ### 🐍 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,ts,java,c,html,css](https://skillicons.dev/icons?i=python,js,ts,java,c,html,css)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css" />
+</p>
 
-### ⚙️ Backend & Frameworks
+### ⚙️ Backend Development & Frameworks
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,fastapi,nodejs,express](https://skillicons.dev/icons?i=django,fastapi,nodejs,express)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express" />
+</p>
 
-### 🤖 AI & Emerging Technologies
+### 🤖 Artificial Intelligence & Emerging Technologies
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Agentic%20AI-Exploring-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Agentic%20AI-Exploring-8B5CF6?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLMs-Language%20Models-2563EB?style=for-the-badge](https://img.shields.io/badge/LLMs-Language%20Models-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0891B2?style=for-the-badge](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0891B2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-AI-16A34A?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-AI-16A34A?style=for-the-badge)" />
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Agentic%20AI-Exploring-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI%20Agents-Intelligent%20Systems-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-Large%20Language%20Models-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-16A34A?style=for-the-badge" />
+</p>
 
-### 🗄️ Databases
+### 🗄️ Databases & Data Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite](https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite" />
+</p>
 
-**Database Knowledge:** SQL | Relational Databases | NoSQL | Database Design
+<p>
+  <img src="https://img.shields.io/badge/SQL-Database%20Querying-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/NoSQL-Database%20Design-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+</p>
 
-### 🛠️ Tools & Platforms
+### 🛠️ Development Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,figma,vercel](https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,figma,vercel)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,figma,vercel" />
+</p>
 
 ### 🌱 Currently Exploring
 
-- Agentic AI and AI Agents
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Application Security
-- AI-powered Automation
-- Cloud and Scalable Application Architecture
+- Agentic AI and autonomous AI agents.
+- LLM application development.
+- Retrieval-Augmented Generation (RAG).
+- AI security and prompt injection protection.
+- AI-powered application development.
+- Cloud infrastructure and scalable architecture.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=firose-git&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=firose-git\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=firose-git&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=firose-git\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" />
-\</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=firose-git&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firose-git&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://nirzak-streak-stats.vercel.app/?user=firose-git&theme=tokyonight&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=firose-git\&theme=tokyonight\&hide_border=true)" width="70%" />
-\</p>
-
----
-
-## 🌐 Let's Connect
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/md-firose-311518267/](https://www.linkedin.com/in/md-firose-311518267/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/mr_2stroke__official/](https://www.instagram.com/mr_2stroke__official/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:mohamedfirose59\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=firose-git&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \### 💡 Think. Build. Innovate. Secure.
-&#x20; \*\*Always Learning | Always Building | Always Exploring\*\*
-\</p>
+## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=firose-git&label=Profile%20Views&color=6366f1&style=flat](https://komarev.com/ghpvc/?username=firose-git\&label=Profile%20Views\&color=6366f1\&style=flat)" />
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-firose-311518267/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/mr_2stroke__official/">
+    <img src="https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:mohamedfirose59@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/firose-git">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=120&section=footer" width="100%" />
+</p>
+
+<h3 align="center">💡 THINK • BUILD • INNOVATE • SECURE</h3>
+
+<p align="center">
+  <b>Always Learning | Always Building | Always Exploring</b>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=firose-git&label=Profile%20Visitors&color=6366f1&style=for-the-badge" />
+</p>
