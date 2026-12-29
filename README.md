@@ -98,61 +98,6 @@ Worked as a lead on the AlgoTrade intraday trading project, contributing to the 
 
 ---
 
-## 🚀 Selected Projects
-
-### ⚡ 01. AutoVolt — IoT Classroom Automation System
-
-**Software Developer | 2025**
-
-An AI-powered IoT classroom automation project designed to support smart device control, energy optimisation and real-time classroom monitoring.
-
-- IoT-based smart device automation.
-- Real-time classroom monitoring.
-- MQTT-based communication.
-- Smart control and energy optimisation concepts.
-- Technologies used: React, Node.js, MongoDB, MQTT and Machine Learning models.
-
-![IoT](https://img.shields.io/badge/IoT-Smart%20Automation-0891B2?style=flat-square)
-![Energy optimisation](https://img.shields.io/badge/Focus-Energy%20Optimisation-16A34A?style=flat-square)
-
-[Browse my repositories for project code](https://github.com/firose-git?tab=repositories)
-
-### 📦 02. Stationery Management System
-
-**Software Developer | 2025**
-
-A web-based inventory management application designed to organise stationery records and simplify inventory operations.
-
-- Web-based inventory management.
-- Organised stationery records.
-- Database-backed application functionality.
-- Technologies: HTML, CSS, JavaScript, Python, Django and MongoDB.
-
-![Django](https://img.shields.io/badge/Python-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-[Browse my repositories](https://github.com/firose-git?tab=repositories)
-
-### 🌦️ 03. Weather Application
-
-**Software Developer | 2023**
-
-A location-based weather application that displays weather conditions for a selected city or location.
-
-- Search for weather conditions by location.
-- Display location-specific weather information.
-- Responsive and user-friendly interface.
-- Built using HTML, CSS, JavaScript and Bootstrap.
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-[Browse my repositories](https://github.com/firose-git?tab=repositories)
-
----
-
 ## 🛠️ Technologies & Tools
 
 ### 💻 Programming Languages
@@ -193,12 +138,12 @@ A location-based weather application that displays weather conditions for a sele
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=firose-git&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firose-git&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most used languages" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=firose-git&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=firose-git&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=firose-git&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=firose-git&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 [![Explore all repositories](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/firose-git?tab=repositories)
