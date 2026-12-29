@@ -137,9 +137,14 @@ Worked as a lead on the AlgoTrade intraday trading project, contributing to the 
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img     width="49%"     src="[https://github-stats-extended.vercel.app/api?username=firose-git&show_icons=true&theme=transparent&hide_border=true&title_color=67E8F9&text_color=CBD5E1&icon_color=A78BFA&bg_color=0B1220](https://github-stats-extended.vercel.app/api?username=firose-git\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=67E8F9\&text_color=CBD5E1\&icon_color=A78BFA\&bg_color=0B1220)"     alt="Mohamed Firose GitHub Statistics"   />   \<img     width="49%"     src="[https://github-stats-extended.vercel.app/api/top-langs/?username=firose-git&layout=compact&theme=transparent&hide_border=true&title_color=67E8F9&text_color=CBD5E1&bg_color=0B1220](https://github-stats-extended.vercel.app/api/top-langs/?username=firose-git\&layout=compact\&theme=transparent\&hide_border=true\&title_color=67E8F9\&text_color=CBD5E1\&bg_color=0B1220)"     alt="Most Used Programming Languages"   /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=firose-git&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=firose-git&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img     width="75%"     src="[https://streak-stats.demolab.com?user=firose-git&hide_border=true&background=0B1220&ring=22D3EE&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=94A3B8&dates=64748B&sideNums=E2E8F0&currStreakNum=F8FAFC&stroke=1E293B](https://streak-stats.demolab.com?user=firose-git\&hide_border=true\&background=0B1220\&ring=22D3EE\&fire=A78BFA\&currStreakLabel=67E8F9\&sideLabels=94A3B8\&dates=64748B\&sideNums=E2E8F0\&currStreakNum=F8FAFC\&stroke=1E293B)"     alt="GitHub Contribution Streak"   /> \</p>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=firose-git&theme=tokyonight&hide_border=true" />
+</p>
 
 
 [![Explore all repositories](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/firose-git?tab=repositories)
